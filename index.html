@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GODS TEAM PANEL</title>
+    
+    <style>
+        /* CSS for Black Background and High Contrast */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            background-color: #000000; /* Black Background */
+            color: #ffffff; /* White Text */
+        }
+        h1 {
+            color: #ffffff;
+            margin-bottom: 30px;
+        }
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #1a1a1a; /* Dark Grey Container */
+            border: 1px solid #333;
+            border-radius: 12px; 
+            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+        }
+        .qr-code img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin-bottom: 25px;
+            display: block; 
+            margin-left: auto;
+            margin-right: auto;
+            border: 2px solid #555;
+        }
+        /* Button common styles */
+        .button {
+            display: block;
+            width: 90%; 
+            margin: 15px auto; 
+            padding: 12px;
+            color: #000000; 
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none; 
+            transition: background-color 0.3s ease; 
+        }
+        
+        /* 1. LOGIN Button */
+        #login-button {
+            background-color: #00aaff; /* Bright Blue */
+            color: #ffffff; /* White text for better contrast on blue */
+        }
+        #login-button:hover {
+            background-color: #0088cc;
+        }
+        
+        /* 2. SCREENSHOT SHARE Button */
+        #screenshot-share-button {
+            background-color: #00ff88; /* Bright Green */
+        }
+        #screenshot-share-button:hover {
+            background-color: #00cc66;
+        }
+
+        /* 3. REFUND A REQUEST Button */
+        #refund-request-button {
+            background-color: #ff0077; /* Bright Pink/Magenta */
+            color: #ffffff; /* White text */
+        }
+        #refund-request-button:hover {
+            background-color: #cc005f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>GODS TEAM PANEL</h1>
+
+        <div class="qr-code">
+            <a href='https://postimages.org/' target='_blank'>
+                <img src='https://i.postimg.cc/K8g4gWBr/Whats-App-Image-2025-10-24-at-23-38-50-9498d570.jpg' 
+                     alt='QR Code'/>
+            </a>
+        </div>
+        
+        <a href="https://karanbannaa108.github.io/GODS-TEAM-PANEL-GTP/" 
+           target="_blank" 
+           class="button" 
+           id="login-button">
+            LOGIN
+        </a>
+        
+        <a href="https://wa.me/917878622242" 
+           target="_blank" 
+           class="button" 
+           id="screenshot-share-button">
+            SCREENSHOT SHARE
+        </a>
+        
+        <a href="#refund-form-section" 
+           class="button" 
+           id="refund-request-button"
+           onclick="document.getElementById('refund-form-section').style.display = 'block';">
+            REFUND A REQUEST
+        </a>
+        
+        <div id="refund-form-section" style="display:none; margin-top: 20px; padding: 15px; border: 1px dashed #555; border-radius: 8px; text-align: left;">
+            <p style="text-align: center; color: #00ff88;">REFUND REQUEST CHAT</p>
+            <textarea id="refund-message" placeholder="Apna refund ka reason aur details yahan likhein..." rows="4" style="width: 95%; padding: 10px; margin-bottom: 10px; border-radius: 5px; border: none; background-color: #2a2a2a; color: white; resize: none;"></textarea>
+            <button onclick="sendRefundMessage()" style="width: 100%; padding: 10px; background-color: #ff0077; color: white; border: none; border-radius: 5px; cursor: pointer;">SEND REQUEST</button>
+        </div>
+
+    </div>
+    
+    <script>
+        function sendRefundMessage() {
+            var message = document.getElementById('refund-message').value;
+            
+            if (message.trim() === "") {
+                alert("Please type your request before sending.");
+                return;
+            }
+            alert("Refund Request Sent: " + message);
+            document.getElementById('refund-message').value = '';
+            document.getElementById('refund-form-section').style.display = 'none';
+        }
+    </script>
+    
+</body>
+</html>
